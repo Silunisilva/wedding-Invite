@@ -1,7 +1,3 @@
-import storyTerraceGoldenHour from '../assets/images/story_terrace_golden_hour_1795963340430.jpg';
-import storyHeirloomDetails from '../assets/images/story_heirloom_details_1795963341161.jpg';
-import storyColonnadePortrait from '../assets/images/story_colonnade_portrait_1795963339408.jpg';
-import storyConservatoryDinner from '../assets/images/story_conservatory_dinner_1795963341239.jpg';
 
 export interface GalleryPhoto {
   id: string;
@@ -56,7 +52,7 @@ export const COUPLE = {
   envelopeBackdrop: '/assets/1.webp',
   heroPoster: '/assets/hero-transparent.webp',
   heroVideoUrl: '/assets/videos/hero.mp4',
-  ballroomPoster: '/src/assets/images/story_conservatory_dinner_1795963341239.jpg',
+  ballroomPoster: '/assets/hero.webp',
   ballroomVideoUrl: '/assets/videos/ballroom-ambient.mp4',
   audioUrl:
     '/assets/A%20Thousand%20Years%20-%20Christina%20Perri%20-%20reduzida.mp3',
@@ -140,70 +136,4 @@ export const WEDDING_EVENTS: WeddingEvent[] = [
   },
 ];
 
-export const GALLERY_PHOTOS: GalleryPhoto[] = [
-  {
-    id: 'invitation-card',
-    src: '/assets/invite.jpeg',
-    alt: 'Official printed wedding invitation card for Hansi and Chamith',
-    figureNumber: 'Plate 01',
-    title: 'The Official Wedding Card',
-    location: 'Hansi & Chamith · 16 Jan 2027',
-    caption:
-      'Our official printed wedding invitation honoring both families and inviting you to Paradise Inn Bolgoda.',
-    aspectClass: 'aspect-[3/4]',
-    colSpanClass: 'md:col-span-5',
-    parallaxOffset: -14,
-  },
-  {
-    id: 'terrace',
-    src: storyTerraceGoldenHour,
-    alt: 'Sunlit stone terrace at golden hour',
-    figureNumber: 'Plate 02',
-    title: 'Golden Hour Romance',
-    location: 'Celebration Atmosphere',
-    caption:
-      'Warm sunlight, quiet gratitude, and the beginning of our journey toward January 16th.',
-    aspectClass: 'aspect-[4/3]',
-    colSpanClass: 'md:col-span-7',
-    parallaxOffset: 16,
-  },
-  {
-    id: 'heirloom',
-    src: storyHeirloomDetails,
-    alt: 'Cotton stationery with dusty rose wax seal, garden roses, and crystal glasses',
-    figureNumber: 'Plate 03',
-    title: 'Pressed Florals & Keepsakes',
-    location: 'Stationery & Details',
-    caption:
-      'Hand-pressed garden blooms, warm cotton textures, and timeless keepsakes prepared for our day.',
-    aspectClass: 'aspect-square',
-    colSpanClass: 'md:col-span-4',
-    parallaxOffset: -12,
-  },
-  {
-    id: 'colonnade',
-    src: storyColonnadePortrait,
-    alt: 'Stone arches at twilight',
-    figureNumber: 'Plate 04',
-    title: 'Walking Hand in Hand',
-    location: 'Twilight Inspiration',
-    caption:
-      'Every step guided by gratitude for the parents and loved ones who brought us here.',
-    aspectClass: 'aspect-[3/4]',
-    colSpanClass: 'md:col-span-4',
-    parallaxOffset: 14,
-  },
-  {
-    id: 'conservatory',
-    src: storyConservatoryDinner,
-    alt: 'Grand Ballroom prepared with warm floral arrangements, candles, and fine dining tables',
-    figureNumber: 'Plate 05',
-    title: 'A Table Set With Joy',
-    location: 'Grand Ballroom · Reception',
-    caption:
-      'Long tables dressed in warm ivory linens, blooms, and candlelight awaiting our cherished guests.',
-    aspectClass: 'aspect-[4/3]',
-    colSpanClass: 'md:col-span-8',
-    parallaxOffset: -10,
-  },
-];
+
