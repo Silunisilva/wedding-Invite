@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #EEE4DA;
+  --color-ivory-pure: #F7F1EB;
+  --color-beige: #D8C4AC;
+  --color-beige-soft: #E6D7C5;
+  --color-blush: #C8A49F;
+  --color-taupe: #8E5B5D;
+  --color-taupe-deep: #6E2B30;
+  --color-chocolate: #4D0E13;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script: "Alex Brush", "Cormorant Garamond", cursive, serif;
+}
+
+:root {
+  --ivory: #EEE4DA;
+  --ivory-pure: #F7F1EB;
+  --beige: #D8C4AC;
+  --beige-soft: #E6D7C5;
+  --blush: #C8A49F;
+  --taupe: #8E5B5D;
+  --taupe-deep: #6E2B30;
+  --chocolate: #4D0E13;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--ivory);
+    color: var(--chocolate);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Fine linen-cotton paper texture */
+.cotton-paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.84' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)' opacity='0.055'/%3E%3C/svg%3E");
+}
+
+/* Soft Cream-Ivory Handmade Cotton-Linen Envelope Paper */
+.ivory-beige-envelope {
+  background-color: #F4EFE7;
+  background-image:
+    radial-gradient(circle at 28% 22%, rgba(255, 253, 250, 0.85) 0%, transparent 58%),
+    radial-gradient(circle at 80% 82%, rgba(216, 206, 192, 0.34) 0%, transparent 62%),
+    linear-gradient(135deg, #FAF7F2 0%, #F1ECE3 54%, #E6DFD3 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='linenFiber'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23linenFiber)' opacity='0.06'/%3E%3C/svg%3E");
+}
+
+/* Warm Sand & Dusty Pink Architectural Surface */
+.taupe-surface {
+  background-color: #D8C4AC;
+  background-image:
+    radial-gradient(circle at 28% 22%, rgba(238, 228, 218, 0.58) 0%, transparent 56%),
+    radial-gradient(circle at 80% 82%, rgba(200, 164, 159, 0.45) 0%, transparent 64%),
+    linear-gradient(135deg, #E7D8C8 0%, #D8C4AC 50%, #C8A49F 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+/* Responsive flat-lay orientation for portrait backdrop (1.webp) */
+.envelope-bg-landscape {
+  display: none;
+}
+
+@media (orientation: landscape) {
+  .envelope-bg-portrait {
+    display: none;
+  }
+  .envelope-bg-landscape {
+    display: block;
+    width: 100vh;
+    height: 100vw;
+    max-width: none;
+    max-height: none;
+    transform: rotate(90deg) scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
