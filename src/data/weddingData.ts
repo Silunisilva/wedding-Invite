@@ -1,3 +1,8 @@
+import storyTerraceGoldenHour from '../assets/images/story_terrace_golden_hour_1795963340430.jpg';
+import storyHeirloomDetails from '../assets/images/story_heirloom_details_1795963341161.jpg';
+import storyColonnadePortrait from '../assets/images/story_colonnade_portrait_1795963339408.jpg';
+import storyConservatoryDinner from '../assets/images/story_conservatory_dinner_1795963341239.jpg';
+
 export interface GalleryPhoto {
   id: string;
   src: string;
@@ -47,8 +52,7 @@ export const COUPLE = {
   city: 'Piliyandala, Sri Lanka',
   venueSummary: 'Paradise Inn Bolgoda · Grand Ballroom',
   targetIso: '2027-01-16T08:30:00+05:30',
-  invitationCardImage:
-    '/assets/aistudio/WhatsApp_Image_2026-11-13_at_12.27.06_35048ed9.jpeg',
+  invitationCardImage: '/assets/invite.jpeg',
   envelopeBackdrop: '/assets/1.webp',
   heroPoster: '/assets/hero-transparent.webp',
   heroVideoUrl: '/assets/videos/hero.mp4',
@@ -133,37 +137,37 @@ export const WEDDING_EVENTS: WeddingEvent[] = [
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'invitation-card',
-    src: '/assets/aistudio/WhatsApp_Image_2026-11-13_at_12.27.06_35048ed9.jpeg',
-    alt: 'Official printed wedding invitation card for Hansi and Chamith with watercolor wildflowers',
+    src: '/assets/invite.jpeg',
+    alt: 'Official printed wedding invitation card for Hansi and Chamith',
     figureNumber: 'Plate 01',
     title: 'The Official Wedding Card',
     location: 'Hansi & Chamith · 16 Jan 2027',
     caption:
-      'Our bespoke wildflower stationery honoring both families and inviting you to Paradise Inn Bolgoda.',
+      'Our official printed wedding invitation honoring both families and inviting you to Paradise Inn Bolgoda.',
     aspectClass: 'aspect-[3/4]',
     colSpanClass: 'md:col-span-5',
     parallaxOffset: -14,
   },
   {
     id: 'terrace',
-    src: '/src/assets/images/story_terrace_golden_hour_1795963340430.jpg',
-    alt: 'Couple embracing on a sunlit stone terrace at golden hour',
+    src: storyTerraceGoldenHour,
+    alt: 'Sunlit stone terrace at golden hour',
     figureNumber: 'Plate 02',
-    title: 'Golden Hour Promises',
-    location: 'Engagement Portraits',
+    title: 'Golden Hour Romance',
+    location: 'Celebration Atmosphere',
     caption:
-      'Warm sunlight, quiet laughter, and the beginning of our journey toward January 16th.',
+      'Warm sunlight, quiet gratitude, and the beginning of our journey toward January 16th.',
     aspectClass: 'aspect-[4/3]',
     colSpanClass: 'md:col-span-7',
     parallaxOffset: 16,
   },
   {
     id: 'heirloom',
-    src: '/src/assets/images/story_heirloom_details_1795963341161.jpg',
+    src: storyHeirloomDetails,
     alt: 'Cotton stationery with dusty rose wax seal, garden roses, and crystal glasses',
     figureNumber: 'Plate 03',
     title: 'Pressed Florals & Keepsakes',
-    location: 'Bridal Details',
+    location: 'Stationery & Details',
     caption:
       'Hand-pressed garden blooms, warm cotton textures, and timeless keepsakes prepared for our day.',
     aspectClass: 'aspect-square',
@@ -172,11 +176,11 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'colonnade',
-    src: '/src/assets/images/story_colonnade_portrait_1795963339408.jpg',
-    alt: 'Couple walking hand in hand beneath stone arches at twilight',
+    src: storyColonnadePortrait,
+    alt: 'Stone arches at twilight',
     figureNumber: 'Plate 04',
     title: 'Walking Hand in Hand',
-    location: 'Twilight Stroll',
+    location: 'Twilight Inspiration',
     caption:
       'Every step guided by gratitude for the parents and loved ones who brought us here.',
     aspectClass: 'aspect-[3/4]',
@@ -185,11 +189,11 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'conservatory',
-    src: '/src/assets/images/story_conservatory_dinner_1795963341239.jpg',
+    src: storyConservatoryDinner,
     alt: 'Grand Ballroom prepared with warm floral arrangements, candles, and fine dining tables',
     figureNumber: 'Plate 05',
     title: 'A Table Set With Joy',
-    location: 'Grand Ballroom · Celebration',
+    location: 'Grand Ballroom · Reception',
     caption:
       'Long tables dressed in warm ivory linens, blooms, and candlelight awaiting our cherished guests.',
     aspectClass: 'aspect-[4/3]',

@@ -200,10 +200,10 @@ export const EventTimelineSection: React.FC = () => {
       id="schedule"
       className="relative bg-[#E8DACB] text-[#4D0E13] border-b border-[#D8C4AC] overflow-hidden"
     >
-      {/* Upper Grand Ballroom Clean Background Video + Ivory Cards */}
+      {/* Upper Celebration Timeline With Ambient hero.mp4 Background + Creme/Sand Veil */}
       <div
         ref={upperBgRef}
-        className="relative overflow-hidden py-20 sm:py-28 px-4 sm:px-8 bg-transparent text-[#F7F1EB]"
+        className="relative overflow-hidden py-20 sm:py-28 px-4 sm:px-8 bg-[#EEE4DA] text-[#4D0E13] border-b border-[#D8C4AC]"
       >
         <motion.div
           style={{y: ballroomY}}
@@ -214,7 +214,7 @@ export const EventTimelineSection: React.FC = () => {
             src={COUPLE.ballroomPoster}
             alt=""
             referrerPolicy="no-referrer"
-            className="absolute inset-0 w-full h-full object-cover object-center scale-[1.1]"
+            className="absolute inset-0 w-full h-full object-cover object-center scale-[1.08]"
           />
 
           {!videoFailed && (
@@ -225,11 +225,15 @@ export const EventTimelineSection: React.FC = () => {
               playsInline
               poster={COUPLE.ballroomPoster}
               onError={() => setVideoFailed(true)}
-              className="absolute inset-0 w-full h-full object-cover object-center scale-[1.1]"
+              className="absolute inset-0 w-full h-full object-cover object-center scale-[1.08]"
             >
-              <source src={COUPLE.ballroomVideoUrl} type="video/mp4" />
+              <source src={COUPLE.heroVideoUrl} type="video/mp4" />
             </video>
           )}
+
+          {/* Warm Creme & Sand Atmospheric Veil for High-Contrast Burgundy Typography */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#EEE4DA]/88 via-[#EEE4DA]/76 to-[#D8C4AC]/84" />
+          <div className="absolute inset-0 cotton-paper-grain opacity-70" />
         </motion.div>
 
         <div className="relative z-20 max-w-[1040px] mx-auto">
@@ -238,22 +242,22 @@ export const EventTimelineSection: React.FC = () => {
             whileInView={{opacity: 1, y: 0, scale: 1}}
             viewport={{once: false, amount: 0.22, margin: '-40px 0px'}}
             transition={{duration: 0.85, ease: [0.22, 1, 0.36, 1]}}
-            className="text-center max-w-2xl mx-auto [text-shadow:0_2px_16px_rgba(20,12,8,0.88),0_1px_3px_rgba(20,12,8,0.95)]"
+            className="text-center max-w-2xl mx-auto px-6 py-7 sm:px-10 sm:py-8 rounded-[3px] bg-[#EEE4DA]/82 backdrop-blur-md border border-[#D8C4AC] shadow-[0_20px_50px_-20px_rgba(77,14,19,0.16)]"
           >
             <BotanicalOrnament
               variant="crown"
-              className="w-16 text-[#F7F1EB] mx-auto mb-2 drop-shadow-[0_2px_8px_rgba(20,12,8,0.85)]"
+              className="w-16 text-[#8E5B5D] mx-auto mb-2"
             />
-            <p className="text-xs uppercase tracking-[0.26em] text-[#E6D7C5] font-medium">
+            <p className="text-xs uppercase tracking-[0.26em] text-[#6E2B30] font-medium">
               Chapter II · {COUPLE.dateDisplay}
             </p>
             <h2
-              className="mt-3 font-serif font-medium text-[#F7F1EB]"
+              className="mt-2.5 font-serif font-medium text-[#4D0E13]"
               style={{fontSize: 'clamp(2.15rem, 4.4vw, 3.5rem)'}}
             >
               Order of the Celebration
             </h2>
-            <p className="mt-3 text-sm sm:text-base text-[#EEE4DA]">
+            <p className="mt-2.5 text-sm sm:text-base text-[#5E1D22]">
               {COUPLE.venueSummary} · {COUPLE.city}
             </p>
           </motion.div>
@@ -262,13 +266,13 @@ export const EventTimelineSection: React.FC = () => {
           <div ref={timelineRef} className="relative mt-16 sm:mt-20">
             <div
               aria-hidden="true"
-              className="absolute left-5 md:left-1/2 top-2 bottom-2 w-[1px] -translate-x-1/2 bg-[#F7F1EB]/40"
+              className="absolute left-5 md:left-1/2 top-2 bottom-2 w-[1px] -translate-x-1/2 bg-[#C8A49F]/55"
             />
 
             <motion.div
               aria-hidden="true"
               style={{scaleY: spineScaleY, transformOrigin: 'top'}}
-              className="absolute left-5 md:left-1/2 top-2 bottom-2 w-[2px] -translate-x-1/2 bg-gradient-to-b from-[#F7F1EB] via-[#C8A49F] to-[#8E5B5D]"
+              className="absolute left-5 md:left-1/2 top-2 bottom-2 w-[2px] -translate-x-1/2 bg-gradient-to-b from-[#D8C4AC] via-[#C8A49F] to-[#8E5B5D]"
             />
 
             <div className="space-y-10 sm:space-y-14">
@@ -292,8 +296,8 @@ export const EventTimelineSection: React.FC = () => {
                       aria-hidden="true"
                       className="absolute left-5 md:left-1/2 top-6 md:top-1/2 -translate-x-1/2 md:-translate-y-1/2 z-20 flex items-center justify-center"
                     >
-                      <span className="w-7 h-7 rounded-full border border-[#D8C4AC] bg-[#F7F1EB] flex items-center justify-center shadow-sm">
-                        <span className="w-2.5 h-2.5 rotate-45 bg-[#8E5B5D]" />
+                      <span className="w-7 h-7 rounded-full border border-[#C8A49F] bg-[#EEE4DA] flex items-center justify-center shadow-sm">
+                        <span className="w-2.5 h-2.5 rotate-45 bg-[#C8A49F]" />
                       </span>
                     </motion.div>
 
@@ -317,7 +321,11 @@ export const EventTimelineSection: React.FC = () => {
                           : 'md:col-start-2 md:text-left md:pl-6'
                       }`}
                     >
-                      <div className="relative p-6 sm:p-8 border border-[#D8C4AC] bg-[#F7F1EB] rounded-[3px] shadow-[0_18px_42px_-16px_rgba(77,14,19,0.22)] hover:border-[#8E5B5D] transition-colors duration-300">
+                      <div className="relative p-6 sm:p-8 border border-[#D8C4AC] bg-[#F7F1EB]/95 backdrop-blur-sm rounded-[3px] shadow-[0_18px_42px_-16px_rgba(77,14,19,0.18)] hover:border-[#C8A49F] transition-colors duration-300">
+                        <div
+                          aria-hidden="true"
+                          className="pointer-events-none absolute inset-2 border border-[#C8A49F]/40 rounded-[2px]"
+                        />
                         <div
                           className={`flex items-center gap-3 ${
                             isLeft ? 'md:justify-end' : 'md:justify-start'

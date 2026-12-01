@@ -81,15 +81,15 @@ const FillRevealPlate: React.FC<FillRevealPlateProps> = ({
           </span>
         </div>
 
-        {/* Fill-Up Card Reveal Animation */}
+        {/* Card Reveal Animation */}
         {!imageError && (
           <motion.div
-            initial={{clipPath: 'inset(100% 0% 0% 0%)', opacity: 0.65}}
-            whileInView={{clipPath: 'inset(0% 0% 0% 0%)', opacity: 1}}
-            viewport={{once: false, amount: 0.22}}
+            initial={{opacity: 0}}
+            whileInView={{opacity: 1}}
+            viewport={{once: true, amount: 0.05}}
             transition={{
-              duration: 1.05,
-              delay: 0.12 + (index % 3) * 0.1,
+              duration: 0.8,
+              delay: 0.08 + (index % 3) * 0.08,
               ease: [0.22, 1, 0.36, 1],
             }}
             className="relative z-10 w-full h-full"
@@ -99,12 +99,12 @@ const FillRevealPlate: React.FC<FillRevealPlateProps> = ({
               alt={photo.alt}
               referrerPolicy="no-referrer"
               onError={() => setImageError(true)}
-              initial={{scale: 1.1}}
+              initial={{scale: 1.06}}
               whileInView={{scale: 1}}
-              viewport={{once: false, amount: 0.22}}
+              viewport={{once: true, amount: 0.05}}
               transition={{
-                duration: 1.2,
-                delay: 0.12 + (index % 3) * 0.1,
+                duration: 1.0,
+                delay: 0.08 + (index % 3) * 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
               className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
@@ -219,10 +219,10 @@ export const StoryGallerySection: React.FC = () => {
               >
                 <div className="relative overflow-hidden rounded-t-[190px] rounded-b-[2px] border border-[#D8C4AC] bg-[#F7F1EB]">
                   <motion.div
-                    initial={{clipPath: 'inset(100% 0% 0% 0%)', opacity: 0.65}}
-                    whileInView={{clipPath: 'inset(0% 0% 0% 0%)', opacity: 1}}
-                    viewport={{once: false, amount: 0.22}}
-                    transition={{duration: 1.05, delay: 0.12, ease: [0.22, 1, 0.36, 1]}}
+                    initial={{opacity: 0}}
+                    whileInView={{opacity: 1}}
+                    viewport={{once: true, amount: 0.05}}
+                    transition={{duration: 0.8, delay: 0.08, ease: [0.22, 1, 0.36, 1]}}
                   >
                     <img
                       src={GALLERY_PHOTOS[0].src}
