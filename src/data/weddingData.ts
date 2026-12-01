@@ -59,7 +59,7 @@ export const COUPLE = {
   ballroomPoster: '/src/assets/images/story_conservatory_dinner_1795963341239.jpg',
   ballroomVideoUrl: '/assets/videos/ballroom-ambient.mp4',
   audioUrl:
-    'https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg.mp3',
+    '/assets/A%20Thousand%20Years%20-%20Christina%20Perri%20-%20reduzida.mp3',
 };
 
 export const FAMILY_BLESSINGS = {
@@ -79,7 +79,7 @@ export const TIMELINE_STEPS: TimelineStep[] = [
     time: '08:30 AM',
     title: 'Poruwa Ceremony',
     detail:
-      'Traditional Sri Lankan Poruwa blessings, Jayamangala Gatha, and ceremonial vows.',
+      'Traditional Sri Lankan Poruwa blessings, Jayamangala Gatha, and ceremonial vows outdoors at Paradise Inn Bolgoda.',
   },
   {
     time: '10:00 AM',
@@ -88,10 +88,16 @@ export const TIMELINE_STEPS: TimelineStep[] = [
       'Warm greetings, refreshments, and floral welcome at the Grand Ballroom.',
   },
   {
-    time: '12:30 PM',
+    time: '12:00 PM',
     title: 'Wedding Luncheon',
     detail:
       'Festive afternoon banquet, champagne toasts, and celebratory music.',
+  },
+  {
+    time: '01:30 PM',
+    title: 'Dancing Floor',
+    detail:
+      'Open dancing floor with lively music and celebration alongside family and friends.',
   },
   {
     time: '03:30 PM',
@@ -109,7 +115,7 @@ export const WEDDING_EVENTS: WeddingEvent[] = [
     time: '08:30 AM – 10:00 AM',
     startIso: '20270116T030000Z',
     endIso: '20270116T043000Z',
-    venueName: 'Paradise Inn Bolgoda — Grand Ballroom',
+    venueName: 'Paradise Inn Bolgoda — Outdoor',
     address: 'Piliyandala, Sri Lanka',
     dressCode: 'Traditional Sri Lankan / Formal Morning Attire',
     description:

@@ -352,121 +352,30 @@ export const StoryGallerySection: React.FC = () => {
           </motion.div>
         </div>
 
-        {/* Balanced Chapter I Header */}
+        {/* Editorial "Our Promise" Quote Divider */}
         <motion.div
-          initial={{opacity: 0, y: 44, scale: 0.97}}
-          whileInView={{opacity: 1, y: 0, scale: 1}}
-          viewport={{once: false, amount: 0.22, margin: '-40px 0px'}}
-          transition={{duration: 0.85, ease: [0.22, 1, 0.36, 1]}}
-          className="text-center max-w-2xl mx-auto mb-14 sm:mb-18"
+          initial={{opacity: 0, y: 24}}
+          whileInView={{opacity: 1, y: 0}}
+          viewport={{once: true, amount: 0.2}}
+          transition={{duration: 0.8, ease: [0.22, 1, 0.36, 1]}}
+          className="mt-8 pt-12 pb-4 border-t border-[#D8C4AC] text-center max-w-3xl mx-auto flex flex-col items-center"
         >
-          <p className="text-xs uppercase tracking-[0.26em] text-[#6E2B30] font-medium">
-            Chapter I · Curated Portraits
-          </p>
-          <h2
-            className="mt-3 font-serif font-medium leading-[1.08] text-[#4D0E13]"
-            style={{fontSize: 'clamp(2.1rem, 4.2vw, 3.4rem)'}}
-          >
-            Timeless Together &amp; Cherished Moments
-          </h2>
-          <motion.div
-            initial={{scaleX: 0.3, opacity: 0}}
-            whileInView={{scaleX: 1, opacity: 1}}
-            viewport={{once: false, amount: 0.25}}
-            transition={{duration: 0.8, delay: 0.15, ease: [0.22, 1, 0.36, 1]}}
-            className="mt-4 flex justify-center"
-          >
-            <BotanicalOrnament variant="divider" className="w-44 text-[#8E5B5D]" />
-          </motion.div>
-          <p className="mt-4 text-sm sm:text-base leading-[1.75] text-[#5E1D22]">
-            Honoring timeless Sri Lankan heritage and quiet elegance, each portrait
-            captures the warmth of our families and the anticipation of our celebration
-            at the Grand Ballroom in Bolgoda.
-          </p>
+          <BotanicalOrnament
+            variant="crown"
+            className="w-12 text-[#8E5B5D] mb-4"
+          />
+          <blockquote className="font-serif italic text-xl sm:text-2xl md:text-[1.75rem] leading-relaxed text-[#4D0E13]">
+            “Two lives woven together with family grace, morning blessings, and a
+            lifetime of quiet joy.”
+          </blockquote>
+          <div className="mt-5 flex items-center justify-center gap-4 w-full max-w-xs">
+            <span className="h-[1px] flex-1 bg-[#C8A49F]/70" />
+            <span className="text-[11px] uppercase tracking-[0.24em] text-[#6E2B30] font-medium whitespace-nowrap">
+              Our Promise · 16th January 2027
+            </span>
+            <span className="h-[1px] flex-1 bg-[#C8A49F]/70" />
+          </div>
         </motion.div>
-
-        {/* Balanced 12-Column Composition With Scroll Parallax */}
-        <div className="space-y-12 sm:space-y-16">
-          {/* Row 1: 7 + 5 = 12 cols */}
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-10 items-end">
-            <FillRevealPlate
-              photo={GALLERY_PHOTOS[1]}
-              index={1}
-              colSpanClass="md:col-span-7"
-              aspectClass="aspect-[16/10]"
-              onSelect={setActiveIndex}
-            />
-            <FillRevealPlate
-              photo={GALLERY_PHOTOS[3]}
-              index={3}
-              colSpanClass="md:col-span-5"
-              aspectClass="aspect-[4/4]"
-              arched
-              onSelect={setActiveIndex}
-            />
-          </div>
-
-          {/* Row 2: 4 + 4 + 4 = 12 cols */}
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-10 items-stretch">
-            <FillRevealPlate
-              photo={GALLERY_PHOTOS[2]}
-              index={2}
-              colSpanClass="md:col-span-4"
-              aspectClass="aspect-[4/5]"
-              onSelect={setActiveIndex}
-            />
-
-            {/* Center Antique Bronze Quote Arch */}
-            <motion.div
-              style={{y: quoteArchY}}
-              className="md:col-span-4 flex flex-col will-change-transform"
-            >
-              <motion.div
-                initial={{opacity: 0, y: 56, scale: 0.94}}
-                whileInView={{opacity: 1, y: 0, scale: 1}}
-                viewport={{once: false, amount: 0.2, margin: '-40px 0px'}}
-                transition={{duration: 0.9, delay: 0.14, ease: [0.22, 1, 0.36, 1]}}
-                className="flex flex-col"
-              >
-                <div className="w-full aspect-[4/5] taupe-surface text-[#4D0E13] border border-[#C8A49F] p-8 sm:p-9 rounded-t-[180px] rounded-b-[4px] flex flex-col justify-between shadow-[0_22px_50px_-20px_rgba(77,14,19,0.16)] relative overflow-hidden">
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-2.5 rounded-t-[170px] rounded-b-[2px] border border-[#EEE4DA]/75"
-                  />
-                  <div className="relative z-10 flex justify-center pt-5">
-                    <BotanicalOrnament
-                      variant="crown"
-                      className="w-14 text-[#4D0E13]/75"
-                    />
-                  </div>
-                  <blockquote className="relative z-10 my-4 font-serif italic text-2xl sm:text-[1.6rem] leading-snug text-center text-[#4D0E13]">
-                    “Two lives woven together with family grace, morning blessings, and a
-                    lifetime of quiet joy.”
-                  </blockquote>
-                  <div className="relative z-10 border-t border-[#C8A49F]/70 pt-4 text-center text-xs uppercase tracking-[0.22em] text-[#6E2B30]">
-                    16th January 2027 · Bolgoda
-                  </div>
-                </div>
-                <div className="mt-3.5 border-b border-[#D8C4AC] pb-3">
-                  <p className="font-serif text-lg sm:text-xl font-medium text-[#4D0E13]">
-                    Our Promise
-                  </p>
-                  <p className="mt-0.5 text-xs text-[#6E2B30]">
-                    {COUPLE.monogram} · Wedding Monograph
-                  </p>
-                </div>
-              </motion.div>
-            </motion.div>
-
-            <FillRevealPlate
-              photo={GALLERY_PHOTOS[4]}
-              index={4}
-              colSpanClass="md:col-span-4"
-              aspectClass="aspect-[4/5]"
-              onSelect={setActiveIndex}
-            />
-          </div>
-        </div>
       </div>
 
       {/* Lightbox Modal */}
